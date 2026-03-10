@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: black;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(4, 39, 39);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+    
+}
+
+.container{
+    
+    border: 2px solid;
+    border-color: skyblue;
+    border-radius: 10px;
+    background-color: #1e1e1e;
+    padding: 20px;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgb(0, 0, 0,0.2);
+    background-image: url(images.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; 
+    
+
+}
+h1{
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(128, 0, 0);
+    font-weight: 900;
+}
+.input-container{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.input-container :nth-child(1){
+    height: 5vh;
+    border-radius: 5px;
+}
+.input-container :nth-child(2){
+    cursor: pointer;
+    border-radius: 5px; 
+    border: none;
+    background-color: #333333;
+    color: #fff; 
+    width: 25%;
+    padding: 10px;
+    transition: background-color 0.3ms;
+}
+.input-container :nth-child(2):hover{
+    background-color: rgb(255, 127, 127);
+}
+input[type="text"]{
+    width: 70%;
+    padding: 10px;
+    border: none;
+    outline: none;
+
+    background-color: white;
+}
+#weather-info{
+     margin-top: 20px;
+     color: white
+}
+.hidden{
+    display: none;
+    
+}
+#error-message{
+    color: red;
+    margin-top: 20px;
+}
+
